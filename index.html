@@ -29,9 +29,14 @@
     <div class="portada__ornamento" aria-hidden="true">❄</div>
   </header>
 
-  <!-- Ancla de anclaje para el contenido posterior (REQ-03). Sin sección visible aún. -->
-  <div id="playlist" class="ancla" tabindex="-1"></div>
+  <!-- REQ-03: Jukebox YouTube resiliente (tarjetas montadas por assets/js/playlist.js) -->
+  <section id="playlist" class="playlist" aria-labelledby="playlist-titulo">
+    <h2 id="playlist-titulo" class="playlist__titulo">Las diez canciones</h2>
+    <p class="playlist__sub">Toca una tarjeta para escucharla. Cada una también tiene enlace directo a YouTube.</p>
+    <div id="playlist-list" class="playlist__lista"><!-- generado desde window.GIFT_DATA --></div>
+  </section>
 
   <script src="./data/gift-data.js"></script>
+  <script src="./assets/js/playlist.js"></script>
 </body>
 </html>

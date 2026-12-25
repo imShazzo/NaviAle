@@ -153,6 +153,166 @@ img {
   scroll-margin-top: 1rem;
 }
 
+/* ---------------------------------------------------------
+   REQ-03: Playlist (jukebox)
+   --------------------------------------------------------- */
+
+.playlist {
+  scroll-margin-top: 1rem;
+  padding: clamp(2rem, 7vw, 3.5rem) clamp(1.25rem, 5vw, 2.5rem)
+    clamp(2.5rem, 8vw, 4rem);
+  background: var(--crema-suave);
+}
+
+.playlist__titulo {
+  margin: 0 0 0.35rem;
+  font-size: clamp(1.6rem, 7vw, 2.4rem);
+  color: var(--verde-oscuro);
+  text-align: center;
+}
+
+.playlist__sub {
+  margin: 0 auto 1.5rem;
+  max-width: 30rem;
+  text-align: center;
+  color: var(--texto-suave);
+  font-size: 0.95rem;
+}
+
+.playlist__lista {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  max-width: var(--ancho);
+  margin: 0 auto;
+}
+
+.tarjeta {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  grid-template-areas:
+    "num info"
+    "acciones acciones"
+    "player player";
+  gap: 0.6rem 0.85rem;
+  align-items: center;
+  padding: 1rem 1rem 1.1rem;
+  background: #ffffff;
+  border: 1px solid rgba(13, 92, 59, 0.16);
+  border-left: 4px solid var(--verde);
+  border-radius: var(--radio);
+  box-shadow: 0 6px 18px rgba(7, 59, 38, 0.08);
+}
+
+.tarjeta__num {
+  grid-area: num;
+  font-weight: 800;
+  font-size: 1.1rem;
+  color: var(--dorado);
+  background: var(--verde-oscuro);
+  border-radius: 12px;
+  min-width: 2.6rem;
+  min-height: 2.6rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tarjeta__info {
+  grid-area: info;
+  min-width: 0;
+}
+
+.tarjeta__titulo {
+  margin: 0;
+  font-size: 1.08rem;
+  line-height: 1.3;
+  color: var(--verde-oscuro);
+  overflow-wrap: anywhere;
+}
+
+.tarjeta__artista {
+  margin: 0.15rem 0 0;
+  font-size: 0.9rem;
+  color: var(--texto-suave);
+}
+
+.tarjeta__acciones {
+  grid-area: acciones;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  align-items: center;
+}
+
+.tarjeta__play {
+  flex: 1 1 auto;
+  min-height: var(--toca); /* área táctil cómoda */
+  min-width: 9rem;
+  padding: 0.6rem 1rem;
+  border: 0;
+  border-radius: 999px;
+  background: var(--verde);
+  color: var(--crema-suave);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.tarjeta__play:hover {
+  background: var(--verde-claro);
+}
+
+.tarjeta__play:focus-visible {
+  outline: 3px solid var(--dorado);
+  outline-offset: 2px;
+}
+
+.tarjeta__enlace {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--toca);
+  padding: 0.6rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid var(--verde);
+  color: var(--verde);
+  font-weight: 600;
+  font-size: 0.92rem;
+  text-decoration: none;
+}
+
+.tarjeta__enlace:hover {
+  background: rgba(13, 92, 59, 0.08);
+}
+
+.tarjeta__enlace:focus-visible {
+  outline: 3px solid var(--dorado);
+  outline-offset: 2px;
+}
+
+.tarjeta__player {
+  grid-area: player;
+}
+
+.tarjeta__iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  border-radius: 12px;
+  background: var(--verde-oscuro);
+}
+
+.tarjeta__aviso {
+  margin: 0;
+  padding: 0.75rem 0.9rem;
+  border-radius: 12px;
+  background: rgba(179, 38, 30, 0.08);
+  border: 1px dashed var(--rojo);
+  color: var(--texto);
+  font-size: 0.9rem;
+}
+
 /* Preferencias de movimiento */
 @media (prefers-reduced-motion: reduce) {
   html {
