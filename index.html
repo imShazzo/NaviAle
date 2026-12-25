@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light" />
+  <title>Para ti, Alejandra — Regalo de Navidad</title>
+  <meta name="description" content="Un regalo navideño: portada, dedicatoria y playlist." />
+  <!-- Rutas relativas: respetan cualquier `base` de GitHub Pages (subcarpeta) -->
+  <link rel="stylesheet" href="./assets/css/styles.css" />
+</head>
+<body>
+  <!-- REQ-01: Portada móvil mobile-first -->
+  <header class="portada" id="portada">
+    <div class="portada__contenido">
+      <p class="portada__sello" aria-hidden="true">✦ Feliz Navidad ✦</p>
+
+      <h1 class="portada__titulo">Para ti,<br />Alejandra</h1>
+
+      <p class="portada__dedicatoria">
+        Este pequeño rincón es solo tuyo: diez canciones, un mensaje guardado
+        y una carta escrita con cariño. Baja despacio y disfrútalo.
+      </p>
+
+      <!-- CTA para bajar (ancla a la zona donde se montará la playlist, REQ-03) -->
+      <a class="portada__cta" href="#playlist">Bajar ↓</a>
+    </div>
+
+    <div class="portada__ornamento" aria-hidden="true">❄</div>
+  </header>
+
+  <!-- Ancla de anclaje para el contenido posterior (REQ-03). Sin sección visible aún. -->
+  <div id="playlist" class="ancla" tabindex="-1"></div>
+
+  <script src="./data/gift-data.js"></script>
+</body>
+</html>
