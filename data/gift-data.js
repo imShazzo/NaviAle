@@ -6,8 +6,13 @@
      - "TODO_YT_ID"  → sustituir por el ID real de cada vídeo.
       - "PLACEHOLDER" → sustituir por el mensaje, la clave, el acertijo y la pista reales.
    `artist` es null cuando el dato real no está confirmado (no se inventan datos).
-   `base` es relativa ("./"): válida tanto en local como en una
-   subcarpeta de GitHub Pages (REQ-06 se encargará de hacerla configurable).
+
+   REQ-06 — `base` es el ÚNICO punto configurable para publicar en una
+   subcarpeta de GitHub Pages. Todas las rutas de index.html, CSS y JS son
+   relativas ("./"), así que el valor por defecto funciona igual en local,
+   en la raíz y en https://<usuario>.github.io/<repo>/. Si alguna vez se
+   necesitara una ruta absoluta, basta con cambiarlo a "/<repo>/".
+   Regla: siempre terminar en "/".
    ========================================================= */
 
 window.GIFT_DATA = {
@@ -90,3 +95,23 @@ window.GIFT_DATA = {
   /* REQ-05: pista opcional que se puede revelar tras el acertijo (pendiente) */
   riddleHint: "PLACEHOLDER"
 };
+
+/* ---------------------------------------------------------
+   REQ-06: autochequeo de `base` (solo consola, no bloquea)
+   Normaliza el valor y avisa si queda mal configurado antes
+   de publicar en la subcarpeta de GitHub Pages.
+   --------------------------------------------------------- */
+(function () {
+  var base = window.GIFT_DATA && window.GIFT_DATA.base;
+  if (typeof base !== "string" || base === "") {
+    console.warn('[REQ-06] GIFT_DATA.base debe ser texto no vacío (p. ej. "./" o "/mi-repo/").');
+    return;
+  }
+  if (!/^(?:\.\/|\/|https?:\/\/[^/]+\/)/.test(base)) {
+    console.warn('[REQ-06] GIFT_DATA.base con formato inesperado:', JSON.stringify(base));
+  }
+  if (base.slice(-1) !== "/") {
+    window.GIFT_DATA.base = base + "/";
+    console.info('[REQ-06] GIFT_DATA.base normalizada con "/" final:', JSON.stringify(window.GIFT_DATA.base));
+  }
+})();
