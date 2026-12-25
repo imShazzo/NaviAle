@@ -1,10 +1,11 @@
 /* =========================================================
    REQ-02: Archivo de datos único (playlist + regalo)
    --------------------------------------------------------
-   ATENCIÓN (SKILLS.md, checklist 4): este archivo contiene
-   marcadores pendientes de revisión antes del despliegue:
-     - "TODO_YT_ID"  → quedan pendientes de confirmar: polar-express.
-      - "PLACEHOLDER" → sustituir por el mensaje, la clave, el acertijo y la pista reales.
+   ATENCIÓN (SKILLS.md, checklist 4): este archivo YA no tiene marcadores
+   pendientes: los 10 ytId están confirmados y los 4 campos de REQ-04/05
+   (lockedMessage, lockedKey, riddle, riddleHint) están rellenados.
+   Si aparece "TODO_YT_ID" o "PLACEHOLDER" en un .js o en la documentación
+   es lógica de comprobación o una nota, no un dato sin rellenar.
    `artist` es null cuando el dato real no está confirmado (no se inventan datos).
 
    REQ-06 — `base` es el ÚNICO punto configurable para publicar en una
@@ -81,19 +82,19 @@ window.GIFT_DATA = {
     }
   ],
 
-  /* REQ-04: mensaje que se desbloquea con la clave (contenido pendiente) */
-  lockedMessage: "PLACEHOLDER",
+  /* REQ-04: mensaje que se desbloquea con la clave (contenido real) */
+  lockedMessage: "Gracias por decir que si ese dia, que sepas que nunca he sido tan feliz como desde que te conozco, te quiero muchisimo y feliz navidad.",
 
-  /* REQ-04: clave del desbloqueo (pendiente de definir con la persona regalada).
+  /* REQ-04: clave del desbloqueo (definida con la persona regalada).
      Se compara normalizada (minúsculas, sin tildes, sin bordes ni espacios dobles).
      Es mecánica lúdica en cliente, NO seguridad criptográfica. */
-  lockedKey: "PLACEHOLDER",
+  lockedKey: "10/06/2026",
 
-  /* REQ-05: acertijo que remite a la palabra de la carta física (pendiente) */
-  riddle: "PLACEHOLDER",
+  /* REQ-05: acertijo que remite a la palabra de la carta física */
+  riddle: "Tengo día, mes y año, pero no soy calendario: guardo el instante en que por fin dejamos de ser 'casi algo'. Cópiale el formato a la fecha de la carta.",
 
-  /* REQ-05: pista opcional que se puede revelar tras el acertijo (pendiente) */
-  riddleHint: "PLACEHOLDER"
+  /* REQ-05: pista opcional que se puede revelar tras el acertijo */
+  riddleHint: "Dos números, barra, dos números, barra, cuatro números. Ni un guion de más."
 };
 
 /* ---------------------------------------------------------
