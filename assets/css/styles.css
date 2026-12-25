@@ -473,57 +473,41 @@ img {
   outline-offset: 2px;
 }
 
-.dedicatoria__nota {
-  margin: 0;
-  text-align: center;
-  font-size: 0.82rem;
-  line-height: 1.55;
-  color: rgba(247, 240, 221, 0.88);
-}
-
 /* ---------------------------------------------------------
-   REQ-05: Cierre con acertijo
+   REQ-05: acertijo integrado dentro de la dedicatoria
+   (misma tarjeta que el desbloqueo, no bloque final aparte)
    --------------------------------------------------------- */
 
-.cierre {
-  scroll-margin-top: 1rem;
-  padding: clamp(2.5rem, 8vw, 4rem) clamp(1.25rem, 5vw, 2.5rem)
-    clamp(3rem, 10vw, 5rem);
-  background: var(--crema);
-}
-
-.cierre__panel {
-  width: 100%;
-  max-width: var(--ancho);
-  margin: 0 auto;
+.dedicatoria__acertijo {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 0.9rem;
-  padding: clamp(1.25rem, 5vw, 2rem);
-  background: #ffffff;
+  gap: 0.75rem;
+  padding: clamp(1rem, 5vw, 1.5rem);
+  background: var(--crema-suave);
+  color: var(--texto);
   border: 1px solid rgba(13, 92, 59, 0.16);
   border-radius: var(--radio);
   box-shadow: var(--sombra);
   text-align: center;
 }
 
-.cierre__titulo {
+.dedicatoria__acertijo-titulo {
   margin: 0;
-  font-size: clamp(1.6rem, 7vw, 2.4rem);
+  font-size: clamp(1.15rem, 5vw, 1.4rem);
   color: var(--verde-oscuro);
 }
 
-.cierre__sub {
+.dedicatoria__acertijo-sub {
   margin: 0;
   max-width: 30rem;
-  font-size: 0.95rem;
+  font-size: 0.92rem;
   color: var(--texto-suave);
 }
 
-.cierre__acertijo {
+.dedicatoria__acertijo-texto {
   margin: 0;
-  font-size: clamp(1.05rem, 4.6vw, 1.25rem);
+  font-size: clamp(1.05rem, 4.6vw, 1.2rem);
   font-weight: 600;
   line-height: 1.55;
   color: var(--verde-oscuro);
@@ -531,7 +515,7 @@ img {
   overflow-wrap: anywhere;
 }
 
-.cierre__zona {
+.dedicatoria__zona {
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -539,7 +523,7 @@ img {
   width: 100%;
 }
 
-.cierre__boton {
+.dedicatoria__pista-boton {
   min-height: var(--toca);
   padding: 0.6rem 1.4rem;
   border-radius: 999px;
@@ -552,16 +536,16 @@ img {
   cursor: pointer;
 }
 
-.cierre__boton:hover {
+.dedicatoria__pista-boton:hover {
   background: rgba(13, 92, 59, 0.08);
 }
 
-.cierre__boton:focus-visible {
+.dedicatoria__pista-boton:focus-visible {
   outline: 3px solid var(--dorado);
   outline-offset: 2px;
 }
 
-.cierre__pista {
+.dedicatoria__pista {
   margin: 0;
   width: 100%;
   padding: 0.75rem 0.9rem;

@@ -1,6 +1,8 @@
 /* =========================================================
-   REQ-05: Cierre con acertijo a la carta física
+   REQ-05: Acertijo a la carta física
    --------------------------------------------------------
+   - Bloque integrado dentro de la sección/dedicatoria
+     (junto al desbloqueo), no como bloque final aparte.
    - El acertijo y la pista se leen de window.GIFT_DATA
      (data/gift-data.js): aquí NO se inventa ningún acertijo
      ni ninguna palabra de la carta.
@@ -16,10 +18,10 @@
   if (typeof document === "undefined") return; // entorno sin DOM (tests)
 
   var datos = glob.GIFT_DATA;
-  var acertijo = document.getElementById("cierre-acertijo");
-  var zonaPista = document.getElementById("cierre-pista-zona");
-  var botonPista = document.getElementById("cierre-pista-boton");
-  var pista = document.getElementById("cierre-pista");
+  var acertijo = document.getElementById("dedicatoria-acertijo");
+  var zonaPista = document.getElementById("dedicatoria-pista-zona");
+  var botonPista = document.getElementById("dedicatoria-pista-boton");
+  var pista = document.getElementById("dedicatoria-pista");
   if (!datos || !acertijo || !zonaPista || !botonPista || !pista) return;
 
   var esPendiente =

@@ -1,10 +1,10 @@
 /* =========================================================
    REQ-02: Archivo de datos único (playlist + regalo)
    --------------------------------------------------------
-   ATENCIÓN (SKILLS.md, checklist 4): este archivo YA no tiene marcadores
+   ATENCIÓN (SKILLS.md, checklist 4): este archivo no tiene marcadores
    pendientes: los 10 ytId están confirmados y los 4 campos de REQ-04/05
    (lockedMessage, lockedKey, riddle, riddleHint) están rellenados.
-   Si aparece "TODO_YT_ID" o "PLACEHOLDER" en un .js o en la documentación
+   Si aparece algún marcador de este tipo en un .js o en la documentación
    es lógica de comprobación o una nota, no un dato sin rellenar.
    `artist` es null cuando el dato real no está confirmado (no se inventan datos).
 
@@ -23,14 +23,8 @@ window.GIFT_DATA = {
     {
       slug: "los-peces-en-el-rio",
       title: "Los peces en el río",
-      artist: "David Bisbal",
-      ytId: "bx6kO3EtmK0"
-    },
-    {
-      slug: "todo-es-posible-en-navidad",
-      title: "Todo es posible en Navidad",
-      artist: "David Bisbal",
-      ytId: "m4qoDcs6YYo"
+      artist: null,
+      ytId: "RW8zG2FRbn4"
     },
     {
       slug: "polar-express",
@@ -43,6 +37,12 @@ window.GIFT_DATA = {
       title: "Last Christmas",
       artist: "Wham!",
       ytId: "E8gmARGvPlI"
+    },
+    {
+      slug: "todo-es-posible-en-navidad",
+      title: "Todo es posible en Navidad",
+      artist: "David Bisbal",
+      ytId: "m4qoDcs6YYo"
     },
     {
       slug: "campana-sobre-campana",
@@ -83,7 +83,7 @@ window.GIFT_DATA = {
   ],
 
   /* REQ-04: mensaje que se desbloquea con la clave (contenido real) */
-  lockedMessage: "Gracias por decir que si ese dia, que sepas que nunca he sido tan feliz como desde que te conozco, te quiero muchisimo y feliz navidad.",
+  lockedMessage: "Gracias por decir que si este dia, que sepas que nunca he sido tan feliz como desde que te conozco, te quiero muchisimo y feliz navidad.",
 
   /* REQ-04: clave del desbloqueo (definida con la persona regalada).
      Se compara normalizada (minúsculas, sin tildes, sin bordes ni espacios dobles).

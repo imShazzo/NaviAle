@@ -42,8 +42,7 @@
     <div class="dedicatoria__panel">
       <h2 id="dedicatoria-titulo" class="dedicatoria__titulo">Una dedicatoria para ti</h2>
       <p class="dedicatoria__sub">
-        Hay un mensaje guardado. Escribe la clave que te dejé para abrirlo:
-        no importan las mayúsculas, las tildes ni los espacios de más.
+        Hay un mensaje guardado. Escribe la clave que te dejé para abrirlo.
       </p>
 
       <form id="dedicatoria-form" class="dedicatoria__form" novalidate>
@@ -53,7 +52,7 @@
             id="dedicatoria-clave"
             class="dedicatoria__input"
             name="clave"
-            type="password"
+            type="text"
             autocomplete="off"
             autocapitalize="none"
             autocorrect="off"
@@ -71,31 +70,23 @@
         <button id="dedicatoria-rebloquear" class="dedicatoria__rebloquear" type="button">Volver a bloquear</button>
       </article>
 
-      <p class="dedicatoria__nota">
-        <strong>Aviso:</strong> esto es una mecánica lúdica. En GitHub Pages todo es estático
-        y la comprobación ocurre en tu navegador: cualquiera podría leerla en el código.
-        No es seguridad criptográfica real ni aquí se guarda ningún dato sensible.
-      </p>
-    </div>
-  </section>
+      <!-- REQ-05: acertijo integrado en la misma tarjeta que la dedicatoria -->
+      <div class="dedicatoria__acertijo">
+        <h3 class="dedicatoria__acertijo-titulo">Antes de que te vayas…</h3>
+        <p class="dedicatoria__acertijo-sub">Este acertijo apunta a una palabra concreta de la carta que tienes en mano.</p>
 
-  <!-- REQ-05: Cierre con acertijo que apunta a la carta física -->
-  <section id="cierre" class="cierre" aria-labelledby="cierre-titulo">
-    <div class="cierre__panel">
-      <h2 id="cierre-titulo" class="cierre__titulo">Antes de que te vayas…</h2>
-      <p class="cierre__sub">Este acertijo apunta a una palabra concreta de la carta que tienes en mano.</p>
+        <p id="dedicatoria-acertijo" class="dedicatoria__acertijo-texto"></p>
 
-      <p id="cierre-acertijo" class="cierre__acertijo"></p>
-
-      <div id="cierre-pista-zona" class="cierre__zona" hidden>
-        <button
-          id="cierre-pista-boton"
-          class="cierre__boton"
-          type="button"
-          aria-expanded="false"
-          aria-controls="cierre-pista"
-        >Ver pista</button>
-        <p id="cierre-pista" class="cierre__pista" role="status" hidden></p>
+        <div id="dedicatoria-pista-zona" class="dedicatoria__zona" hidden>
+          <button
+            id="dedicatoria-pista-boton"
+            class="dedicatoria__pista-boton"
+            type="button"
+            aria-expanded="false"
+            aria-controls="dedicatoria-pista"
+          >Ver pista</button>
+          <p id="dedicatoria-pista" class="dedicatoria__pista" role="status" hidden></p>
+        </div>
       </div>
     </div>
   </section>

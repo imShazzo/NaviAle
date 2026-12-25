@@ -10,9 +10,15 @@
      a la clave guardada en los datos.
    - "PLACEHOLDER" / "TODO_..." / vacío se tratan como dato
      pendiente: se avisa con suave en lugar de adivinar.
-   - Aviso explícito en la propia sección: en GitHub Pages
-     estático esto es una mecánica lúdica, NO seguridad
-     criptográfica real. No se manejan datos sensibles.
+   - La clave se compara normalizada aunque el campo sea de
+     texto visible (type="text"): la normalización no depende
+     de que los caracteres se oculten.
+   - NOTA (SKILLS.md, checklist 3): en GitHub Pages estático
+     esto es una mecánica lúdica, NO seguridad criptográfica
+     real: la comprobación ocurre en el navegador de quien
+     visita la página. Esta aclaración se mantiene aquí, en el
+     código, y no se muestra en la interfaz. No se manejan
+     datos sensibles ni se guarda nada (ni localStorage).
    ========================================================= */
 
 (function (glob) {
