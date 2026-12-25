@@ -3,7 +3,7 @@
    --------------------------------------------------------
    ATENCIÓN (SKILLS.md, checklist 4): este archivo contiene
    marcadores pendientes de revisión antes del despliegue:
-     - "TODO_YT_ID"  → sustituir por el ID real de cada vídeo.
+     - "TODO_YT_ID"  → quedan pendientes de confirmar: polar-express.
       - "PLACEHOLDER" → sustituir por el mensaje, la clave, el acertijo y la pista reales.
    `artist` es null cuando el dato real no está confirmado (no se inventan datos).
 
@@ -22,62 +22,62 @@ window.GIFT_DATA = {
     {
       slug: "los-peces-en-el-rio",
       title: "Los peces en el río",
-      artist: null,
-      ytId: "TODO_YT_ID"
+      artist: "David Bisbal",
+      ytId: "bx6kO3EtmK0"
     },
     {
       slug: "todo-es-posible-en-navidad",
       title: "Todo es posible en Navidad",
       artist: "David Bisbal",
-      ytId: "TODO_YT_ID"
+      ytId: "m4qoDcs6YYo"
     },
     {
       slug: "polar-express",
       title: "Polar Express",
       artist: null,
-      ytId: "TODO_YT_ID"
+      ytId: "Bg5vVdniNpI"
     },
     {
       slug: "last-christmas",
       title: "Last Christmas",
       artist: "Wham!",
-      ytId: "TODO_YT_ID"
+      ytId: "E8gmARGvPlI"
     },
     {
       slug: "campana-sobre-campana",
       title: "Campana sobre campana",
       artist: null,
-      ytId: "TODO_YT_ID"
+      ytId: "Is9ph9d0RDY"
     },
     {
       slug: "chiquirritin",
       title: "Chiquirritín",
       artist: null,
-      ytId: "TODO_YT_ID"
+      ytId: "mg4MbaYop30"
     },
     {
       slug: "all-i-want-for-christmas-is-you",
       title: "All I Want for Christmas Is You",
       artist: "Mariah Carey",
-      ytId: "TODO_YT_ID"
+      ytId: "yXQViqx6GMY"
     },
     {
       slug: "la-marimorena",
       title: "La marimorena",
       artist: null,
-      ytId: "TODO_YT_ID"
+      ytId: "MP6tQ_k2rkQ"
     },
     {
       slug: "hacia-belen-va-una-burra",
       title: "Hacia Belén va una burra",
       artist: null,
-      ytId: "TODO_YT_ID"
+      ytId: "5wYpiSDRnqg"
     },
     {
       slug: "feliz-navidad-jose-feliciano",
       title: "Feliz Navidad",
       artist: "José Feliciano",
-      ytId: "TODO_YT_ID"
+      ytId: "N8NcQzMQN_U"
     }
   ],
 
