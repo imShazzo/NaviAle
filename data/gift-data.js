@@ -4,7 +4,7 @@
    ATENCIÓN (SKILLS.md, checklist 4): este archivo contiene
    marcadores pendientes de revisión antes del despliegue:
      - "TODO_YT_ID"  → sustituir por el ID real de cada vídeo.
-     - "PLACEHOLDER" → sustituir por el mensaje y el acertijo reales.
+      - "PLACEHOLDER" → sustituir por el mensaje, la clave, el acertijo y la pista reales.
    `artist` es null cuando el dato real no está confirmado (no se inventan datos).
    `base` es relativa ("./"): válida tanto en local como en una
    subcarpeta de GitHub Pages (REQ-06 se encargará de hacerla configurable).
@@ -79,6 +79,14 @@ window.GIFT_DATA = {
   /* REQ-04: mensaje que se desbloquea con la clave (contenido pendiente) */
   lockedMessage: "PLACEHOLDER",
 
+  /* REQ-04: clave del desbloqueo (pendiente de definir con la persona regalada).
+     Se compara normalizada (minúsculas, sin tildes, sin bordes ni espacios dobles).
+     Es mecánica lúdica en cliente, NO seguridad criptográfica. */
+  lockedKey: "PLACEHOLDER",
+
   /* REQ-05: acertijo que remite a la palabra de la carta física (pendiente) */
-  riddle: "PLACEHOLDER"
+  riddle: "PLACEHOLDER",
+
+  /* REQ-05: pista opcional que se puede revelar tras el acertijo (pendiente) */
+  riddleHint: "PLACEHOLDER"
 };

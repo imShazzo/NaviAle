@@ -36,7 +36,72 @@
     <div id="playlist-list" class="playlist__lista"><!-- generado desde window.GIFT_DATA --></div>
   </section>
 
+  <!-- REQ-04: Dedicatoria bloqueada (desbloqueo lúdico en cliente, sin backend) -->
+  <section id="dedicatoria" class="dedicatoria" aria-labelledby="dedicatoria-titulo">
+    <div class="dedicatoria__panel">
+      <h2 id="dedicatoria-titulo" class="dedicatoria__titulo">Una dedicatoria para ti</h2>
+      <p class="dedicatoria__sub">
+        Hay un mensaje guardado. Escribe la clave que te dejé para abrirlo:
+        no importan las mayúsculas, las tildes ni los espacios de más.
+      </p>
+
+      <form id="dedicatoria-form" class="dedicatoria__form" novalidate>
+        <label class="dedicatoria__label" for="dedicatoria-clave">Clave de la dedicatoria</label>
+        <div class="dedicatoria__fila">
+          <input
+            id="dedicatoria-clave"
+            class="dedicatoria__input"
+            name="clave"
+            type="password"
+            autocomplete="off"
+            autocapitalize="none"
+            autocorrect="off"
+            spellcheck="false"
+            enterkeyhint="go"
+            placeholder="Tu clave"
+          />
+          <button id="dedicatoria-abrir" class="dedicatoria__boton" type="submit">Abrir</button>
+        </div>
+        <p id="dedicatoria-aviso" class="dedicatoria__aviso" role="status" aria-live="polite" hidden></p>
+      </form>
+
+      <article id="dedicatoria-mensaje" class="dedicatoria__carta" tabindex="-1" hidden>
+        <p id="dedicatoria-texto" class="dedicatoria__texto"></p>
+        <button id="dedicatoria-rebloquear" class="dedicatoria__rebloquear" type="button">Volver a bloquear</button>
+      </article>
+
+      <p class="dedicatoria__nota">
+        <strong>Aviso:</strong> esto es una mecánica lúdica. En GitHub Pages todo es estático
+        y la comprobación ocurre en tu navegador: cualquiera podría leerla en el código.
+        No es seguridad criptográfica real ni aquí se guarda ningún dato sensible.
+      </p>
+    </div>
+  </section>
+
+  <!-- REQ-05: Cierre con acertijo que apunta a la carta física -->
+  <section id="cierre" class="cierre" aria-labelledby="cierre-titulo">
+    <div class="cierre__panel">
+      <h2 id="cierre-titulo" class="cierre__titulo">Antes de que te vayas…</h2>
+      <p class="cierre__sub">Este acertijo apunta a una palabra concreta de la carta que tienes en mano.</p>
+
+      <p id="cierre-acertijo" class="cierre__acertijo"></p>
+
+      <div id="cierre-pista-zona" class="cierre__zona" hidden>
+        <button
+          id="cierre-pista-boton"
+          class="cierre__boton"
+          type="button"
+          aria-expanded="false"
+          aria-controls="cierre-pista"
+        >Ver pista</button>
+        <p id="cierre-pista" class="cierre__pista" role="status" hidden></p>
+      </div>
+    </div>
+  </section>
+
   <script src="./data/gift-data.js"></script>
   <script src="./assets/js/playlist.js"></script>
+  <script src="./assets/js/unlock.js"></script>
+  <script src="./assets/js/cierre.js"></script>
 </body>
 </html>
